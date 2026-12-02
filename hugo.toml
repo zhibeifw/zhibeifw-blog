@@ -1,0 +1,7 @@
+baseURL = "https://blog.zhibeifw.com/"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh-cn"
+title = "智悲佛网博客"
+theme = "zhibei"
+timeZone = "Asia/Shanghai"
+disableKinds = ["taxonomy", "term"]

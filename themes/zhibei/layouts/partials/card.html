@@ -1,0 +1,8 @@
+<a class="highlight" data-article href="{{ .RelPermalink }}">
+  <img class="secondary-cover" src="{{ partial "cover-url.html" . }}" alt="">
+  <span class="highlight-copy">
+    <span class="kind">{{ .Params.category }}</span>
+    <strong>{{ partial "card-title.html" . }}</strong>
+    {{ partial "date.html" . }}
+  </span>
+</a>

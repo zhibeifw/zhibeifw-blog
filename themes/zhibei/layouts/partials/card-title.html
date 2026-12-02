@@ -1,0 +1,5 @@
+{{- with .Params.featureTitleLines -}}
+  {{- range $i, $line := . -}}{{ if $i }}<br>{{ end }}{{ $line }}{{ end -}}
+{{- else -}}
+  {{- .Title -}}
+{{- end -}}

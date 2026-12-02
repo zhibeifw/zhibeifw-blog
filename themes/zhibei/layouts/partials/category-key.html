@@ -1,0 +1,2 @@
+{{- $keys := dict "使用指南" "guide" "产品更新" "update" "政策说明" "policy" -}}
+{{- return (default . (index $keys .)) -}}

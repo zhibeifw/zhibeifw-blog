@@ -1,0 +1,38 @@
+{{ define "main" }}
+<main class="blog-home is-archive">
+  <section class="archive" aria-labelledby="archive-title">
+    <a class="text-link archive-back" href="{{ site.Home.RelPermalink }}#zbfw-all">← 返回首页</a>
+    <h1 id="archive-title" class="archive-title">{{ .Title }}</h1>
+    <div class="categories archive-tools" hidden>
+      <button type="button" class="filter-toggle" aria-expanded="false" aria-controls="archive-fields">筛选</button>
+      <div class="archive-fields" id="archive-fields">
+        <span class="filters-label">筛选</span>
+        <details class="topic-picker">
+          <summary class="topic-trigger">全部分类</summary>
+          <div class="topic-options" role="group" aria-label="文章分类">
+            <button type="button" data-choose="all">全部分类</button>
+            {{ range .RegularPages.GroupByParam "category" }}
+            <button type="button" data-choose="{{ partial "category-key.html" .Key }}">{{ .Key }}</button>
+            {{ end }}
+          </div>
+        </details>
+        <select aria-label="年份" data-year><option value="">全部年份</option>
+          {{ range .RegularPages.GroupByDate "2006" }}<option value="{{ .Key }}">{{ .Key }} 年</option>{{ end }}
+        </select>
+        <select aria-label="月份" data-month><option value="">全部月份</option>
+          {{ range seq 12 }}<option value="{{ printf "%02d" . }}">{{ . }} 月</option>{{ end }}
+        </select>
+        <button type="button" class="filter-reset">重置</button>
+      </div>
+    </div>
+    <p class="archive-empty" role="status" hidden>没有符合筛选条件的文章。</p>
+    <ul class="story-list">{{ range .RegularPages.ByDate.Reverse }}{{ partial "story.html" . }}{{ end }}</ul>
+    <nav class="archive-pages" aria-label="文章分页" hidden>
+      <button type="button" class="text-link" data-prev>← 上一页</button>
+      <span class="page-count" aria-live="polite"></span>
+      <button type="button" class="text-link" data-next>下一页 →</button>
+    </nav>
+  </section>
+</main>
+<script defer src="{{ "js/archive.js" | relURL }}"></script>
+{{ end }}

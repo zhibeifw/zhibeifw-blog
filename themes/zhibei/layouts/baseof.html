@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ site.Language.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="stylesheet" href="{{ "css/blog.css" | relURL }}">
+  {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+</head>
+<body id="blog"><div class="blog-frame"><div class="blog-page">
+<header class="mast">
+        <a href="{{ site.Home.RelPermalink }}" class="wordmark" data-home aria-label="返回智悲佛网博客首页">
+          <img src="{{ "images/logo.webp" | relURL }}" width="29" height="29" alt="">
+          {{ site.Title }}
+        </a>
+        <a data-main-site href="https://zhibeifw.com/" target="_blank" rel="noopener">返回主站 <span aria-hidden="true">↗</span></a>
+        <script>
+          {
+            const hostname = window.location.hostname;
+            if (["blog.zhibeifw.com", "blog.zhibeifw.org", "blog.zhibeifw.app"].includes(hostname)) {
+              document.querySelector("[data-main-site]").href = "https://" + hostname.slice("blog.".length) + "/";
+            }
+          }
+        </script>
+      </header>
+  {{ block "main" . }}{{ end }}
+  <footer class="blog-footer"><span>Copyright © {{ now.Year }} 智悲佛网</span><a href="https://zhibeifw.com/privacy.html" target="_blank" rel="noopener">隐私政策</a></footer>
+</div></div></body></html>

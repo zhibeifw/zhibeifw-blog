@@ -1,0 +1,13 @@
+{{ define "main" }}
+<main class="reading"><article>
+  <header class="story-heading">
+    <div class="article-meta"><span class="kind">{{ .Params.category }}</span>{{ partial "date.html" . }}</div>
+    <h1>{{ .Title }}</h1>
+  </header>
+  <figure class="lead-art">
+    <img src="{{ partial "cover-url.html" . }}" alt="{{ .Params.coverAlt }}">
+    {{ with .Params.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+  <div class="story-body">{{ .Content }}</div>
+</article></main>
+{{ end }}

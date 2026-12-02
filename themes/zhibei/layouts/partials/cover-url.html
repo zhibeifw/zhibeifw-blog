@@ -1,0 +1,5 @@
+{{- $image := .Resources.Get .Params.cover -}}
+{{- if not $image -}}
+  {{- errorf "文章 %s 缺少封面文件 %v" .RelPermalink .Params.cover -}}
+{{- end -}}
+{{- return $image.RelPermalink -}}
