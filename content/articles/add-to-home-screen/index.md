@@ -5,7 +5,6 @@ category = "使用指南"
 cover = "cover.webp"
 coverAlt = "智悲佛网的主屏幕图标"
 caption = "智悲佛网网页版的主屏幕图标。"
-featuredOrder = 2
 +++
 
 把智悲佛网放到手机桌面，下次想听课时，轻点图标就能打开。

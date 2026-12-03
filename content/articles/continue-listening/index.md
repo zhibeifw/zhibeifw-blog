@@ -5,7 +5,6 @@ category = "使用指南"
 cover = "cover.webp"
 coverAlt = "iPhone 上正在播放的课程"
 caption = "智悲佛网的 iPhone 播放界面。"
-featuredOrder = 3
 +++
 
 在支持 iCloud 同步的 Apple 设备上登录同一个 Apple 账户，打开同一集，就能从上次停下的位置接着听。

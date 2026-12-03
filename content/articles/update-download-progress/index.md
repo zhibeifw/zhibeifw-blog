@@ -5,7 +5,6 @@ category = "产品更新"
 cover = "cover.webp"
 coverAlt = "更新下载进度窗口"
 caption = "Windows 下载版显示更新下载进度。"
-featuredOrder = 5
 +++
 
 Android、Mac 和 Windows 下载版可以在应用内下载新版本。
