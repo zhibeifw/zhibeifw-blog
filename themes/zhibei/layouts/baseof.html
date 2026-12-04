@@ -18,15 +18,23 @@
           {{ site.Title }}
         </a>
         <a data-main-site href="https://zhibeifw.com/" target="_blank" rel="noopener">返回主站 <span aria-hidden="true">↗</span></a>
-        <script>
-          {
-            const hostname = window.location.hostname;
-            if (["blog.zhibeifw.com", "blog.zhibeifw.org", "blog.zhibeifw.app"].includes(hostname)) {
-              document.querySelector("[data-main-site]").href = "https://" + hostname.slice("blog.".length) + "/";
-            }
-          }
-        </script>
       </header>
   {{ block "main" . }}{{ end }}
-  <footer class="blog-footer"><span>Copyright © {{ now.Year }} 智悲佛网</span><a href="https://zhibeifw.com/privacy.html" target="_blank" rel="noopener">隐私政策</a></footer>
+  <footer class="blog-footer">
+    <span>Copyright © {{ now.Year }} 智悲佛网</span>
+    <nav aria-label="页脚导航">
+      <a data-main-site href="https://zhibeifw.com/privacy.html" target="_blank" rel="noopener">隐私政策</a>
+      <a data-main-site href="https://zhibeifw.com/contact.html" target="_blank" rel="noopener">联系智悲佛网</a>
+    </nav>
+  </footer>
+  <script>
+    {
+      const hostname = window.location.hostname;
+      if (["blog.zhibeifw.com", "blog.zhibeifw.org", "blog.zhibeifw.app"].includes(hostname)) {
+        for (const link of document.querySelectorAll("[data-main-site]")) {
+          link.hostname = hostname.slice("blog.".length);
+        }
+      }
+    }
+  </script>
 </div></div></body></html>
