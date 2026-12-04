@@ -230,7 +230,7 @@ html, body { margin: 0; background: white; }
   --news-row-pad: 36px;
   --news-section-pad: 76px;
 }
-#blog .blog-home:not(.is-archive) { padding-inline: var(--home-inset); padding-bottom: 0; }
+#blog .blog-home:not(.is-archive) { padding-inline: var(--home-inset); padding-bottom: var(--news-section-pad); }
 #blog .mast, #blog .blog-footer { padding-inline: var(--home-inset); }
 #blog .feature-art { grid-column: 1; grid-row: 1; }
 #blog .feature-copy { grid-column: 2; grid-row: 1; padding: clamp(24px,3cqi,36px); }
@@ -281,7 +281,7 @@ html, body { margin: 0; background: white; }
 #blog .blog-home:not(.is-archive) .archive {
   background: var(--blog-paper);
   border-top: 1px solid var(--blog-line);
-  padding-bottom: var(--news-section-pad);
+  padding-bottom: 0;
 }
 #blog .blog-home:not(.is-archive) .archive h2 { text-align: left; }
 #blog .feature, #blog .highlight, #blog .story { color: var(--blog-ink); }
