@@ -394,15 +394,40 @@ html, body { margin: 0; background: white; }
 #blog .lead-art { width: var(--art-width); max-width: 100%; margin: clamp(28px,4cqi,48px) auto 0; }
 #blog .lead-art img { width: 100%; aspect-ratio: 1.85; object-fit: cover; border-radius: 16px; }
 #blog .lead-art figcaption { margin-top: 12px; color: var(--blog-muted); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: normal; }
-#blog .story-body { margin-top: clamp(28px,3.5cqi,44px); }
-#blog .reading .story-body p { font-size: var(--reader-copy); line-height: var(--reader-line); letter-spacing: var(--reader-tracking); font-weight: 400; color: var(--blog-ink); }
-#blog .reading .story-body > p:first-child { margin: 0; }
-#blog .reading .story-body h2 { font-size: var(--reader-sub); line-height: var(--reader-sub-line); letter-spacing: var(--reader-sub-tracking); margin: 28px 0 8px; }
+#blog .story-body {
+  margin-top: clamp(28px,3.5cqi,44px);
+  --reader-latin: "SF Pro Display";
+  --reader-section-gap: 52px;
+  --reader-fallback: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Helvetica, Arial, "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  font-family: "SF Pro SC", var(--reader-latin), var(--reader-fallback);
+  font-size: var(--reader-copy);
+  line-height: var(--reader-line);
+  letter-spacing: var(--reader-tracking);
+  color: var(--blog-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+#blog .reading .story-body p {
+  font: inherit;
+  letter-spacing: inherit;
+  margin: 0 0 1.4211em;
+}
+#blog .story-body a { color: #06c; text-decoration: underline; }
+#blog .reading .story-body h2 {
+  font-family: "SF Pro SC", "SF Pro Display", var(--reader-fallback);
+  font-size: var(--reader-sub);
+  line-height: var(--reader-sub-line);
+  font-weight: 700;
+  letter-spacing: var(--reader-sub-tracking);
+  margin: var(--reader-section-gap) 0 16px;
+}
 #blog .reading ol { padding-left: 1.65em; }
 @container (max-width: 1068px) {
+ #blog .story-body { --reader-latin: "SF Pro Text"; --reader-section-gap: 48px; }
  #blog .reading { --read-width: 576px; --art-width: 692px; --reader-title: 40px; --reader-title-line: 44px; --reader-copy: 17px; --reader-line: 25px; --reader-tracking: normal; --reader-sub: 21px; --reader-sub-line: 28px; --reader-sub-tracking: .011em; }
 }
 @container (max-width: 734px) {
+ #blog .story-body { --reader-section-gap: 44px; }
  #blog .reading { --read-width: min(87.5cqi,362.25px); --art-width: min(100cqi,414px); --reader-title: 32px; --reader-title-line: 39px; padding-top: 12px; }
  #blog .reading .back { margin-bottom: 12px; }
  #blog .lead-art img { aspect-ratio: 1.5; border-radius: 0; }
@@ -411,3 +436,25 @@ html, body { margin: 0; background: white; }
 #blog a[data-article], #blog .wordmark { color: inherit; text-decoration: none; }
 #blog a.wordmark {font-size: var(--brand-size); font-weight: 600;}
 #blog .story-body img {max-width:100%;height:auto}
+
+#blog .story-body .article-video {
+  display: block;
+  width: min(78%, 36svh);
+  height: auto;
+  aspect-ratio: 9 / 16;
+  margin: 24px auto;
+  border-radius: 12px;
+  background: #111;
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  #blog .story-body .article-video { width: min(100%, 48svh); }
+}
+
+#blog .story-body .article-video:fullscreen {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 0;
+}

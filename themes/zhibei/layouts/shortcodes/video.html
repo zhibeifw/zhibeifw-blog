@@ -1,0 +1,9 @@
+{{- $video := .Page.Resources.Get (.Get "src") -}}
+{{- if not $video -}}
+  {{- errorf "找不到文章视频：%s" (.Get "src") -}}
+{{- end -}}
+<video class="article-video" controls playsinline preload="metadata"
+  aria-label="{{ .Get "label" }}"
+  {{ with .Page.Resources.Get (.Get "poster") }}poster="{{ .RelPermalink }}"{{ end }}>
+  <source src="{{ $video.RelPermalink }}" type="{{ $video.MediaType.Type }}">
+</video>
