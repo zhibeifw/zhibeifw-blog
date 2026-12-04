@@ -2,13 +2,14 @@
 <html lang="{{ site.Language.LanguageCode }}">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
   <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
   <link rel="canonical" href="{{ .Permalink }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
   <link rel="stylesheet" href="{{ "css/blog.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/site-theme.css" | relURL }}">
   {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
 </head>
 <body id="blog"><div class="blog-frame"><div class="blog-page">
@@ -20,12 +21,16 @@
         <a data-main-site href="https://zhibeifw.com/" target="_blank" rel="noopener">返回主站 <span aria-hidden="true">↗</span></a>
       </header>
   {{ block "main" . }}{{ end }}
-  <footer class="blog-footer">
-    <span>Copyright © {{ now.Year }} 智悲佛网</span>
-    <nav aria-label="页脚导航">
-      <a data-main-site href="https://zhibeifw.com/privacy.html" target="_blank" rel="noopener">隐私政策</a>
-      <a data-main-site href="https://zhibeifw.com/contact.html" target="_blank" rel="noopener">联系智悲佛网</a>
-    </nav>
+</div></div>
+  <footer class="site-footer" id="site-footer">
+    <div class="site-footer-inner">
+      <p>Copyright &copy; {{ now.Year }} 智悲佛网，保留所有权利。</p>
+      <nav aria-label="页脚导航">
+        <a href="{{ site.Home.RelPermalink }}">博客</a>
+        <a data-main-site href="https://zhibeifw.com/privacy.html">隐私政策</a>
+        <a data-main-site href="https://zhibeifw.com/contact.html">联系智悲佛网</a>
+      </nav>
+    </div>
   </footer>
   <script>
     {
@@ -37,4 +42,4 @@
       }
     }
   </script>
-</div></div></body></html>
+</body></html>
