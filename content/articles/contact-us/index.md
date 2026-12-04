@@ -8,7 +8,7 @@ coverAlt = "智悲佛网标志"
 
 ## 咨询与反馈
 
-**一般咨询**　如果你对课程、应用安装或使用方式有疑问，请发邮件至 [hello@zhibeifw.com](mailto:hello@zhibeifw.com)，或致电 [+1 646 389 1020](tel:+16463891020)。
+**一般性咨询**　如果你对课程、应用安装或使用方式有疑问，请发邮件至 [hello@zhibeifw.com](mailto:hello@zhibeifw.com)，或致电 [+1 646 389 1020](tel:+16463891020)。
 
 **开发者联系**　如需报告应用故障、讨论开发问题或提出功能建议，请发邮件至 [dev@zhibeifw.com](mailto:dev@zhibeifw.com)。
 
@@ -27,3 +27,7 @@ coverAlt = "智悲佛网标志"
 ## 关注智悲佛网
 
 在 [X](https://x.com/zhibeifw) 或 [Facebook](https://facebook.com/zhibeifw) 上关注 **@zhibeifw**，也可以订阅 [Telegram 频道 @zhibeifw](https://t.me/zhibeifw)，了解智悲佛网的最新动态。
+
+## 开发与开源
+
+智悲佛网的应用和官网均已开源。你可以在 [GitHub](https://github.com/zhibeifw/) 查看源代码，也可以在对应项目中报告问题、提出功能建议或提交代码改进。

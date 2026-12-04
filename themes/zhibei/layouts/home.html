@@ -1,7 +1,7 @@
 {{ define "main" }}
 <main class="blog-home">
   {{ $articles := (where site.RegularPages "Section" "articles").ByDate.Reverse }}
-  {{ with first 6 $articles }}
+  {{ with first 4 $articles }}
   <section aria-labelledby="latest">
     <h1 id="latest">最新消息</h1>
     {{ with index . 0 }}
@@ -14,11 +14,10 @@
       <div class="feature-art"><img class="featured-cover" src="{{ partial "cover-url.html" . }}" alt=""></div>
     </article>
     {{ end }}
-    {{ with first 2 (after 1 .) }}<div class="highlights-grid">{{ range . }}{{ partial "card.html" . }}{{ end }}</div>{{ end }}
-    {{ with after 3 . }}<div class="highlights-grid compact-features">{{ range . }}{{ partial "card.html" . }}{{ end }}</div>{{ end }}
+    {{ with after 1 . }}<div class="highlights-grid compact-features">{{ range . }}{{ partial "card.html" . }}{{ end }}</div>{{ end }}
   </section>
   {{ end }}
-  {{ with first 6 (after 6 $articles) }}
+  {{ with first 8 (after 4 $articles) }}
   <section class="archive" aria-labelledby="zbfw-all">
     <h2 id="zbfw-all">更多信息</h2>
     <ul class="story-list">{{ range . }}{{ partial "story.html" . }}{{ end }}</ul>
