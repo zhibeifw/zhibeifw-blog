@@ -20,7 +20,7 @@ coverAlt = "智悲佛网标志"
 - **Telegram**　向 [@zhibeifw_com](https://t.me/zhibeifw_com) 发送私信。
 - **Signal**　搜索完整用户名 `zhibeifw.01`。
 
-## 官方网站
+## 网站
 
 访问 [www.zhibeifw.com](https://www.zhibeifw.com/)，下载应用或打开网页版听课。如果暂时无法访问主站，请使用备用网址 [www.zhibeifw.org](https://www.zhibeifw.org/)。
 
