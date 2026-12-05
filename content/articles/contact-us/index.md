@@ -16,7 +16,6 @@ coverAlt = "智悲佛网标志"
 
 你也可以通过以下方式给我们发消息。
 
-- **微信（WeChat）**　搜索微信号 `zhibeifw_com`。
 - **Telegram**　向 [@zhibeifw_com](https://t.me/zhibeifw_com) 发送私信。
 - **Signal**　搜索完整用户名 `zhibeifw.01`。
 
