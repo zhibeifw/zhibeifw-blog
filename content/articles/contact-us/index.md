@@ -14,10 +14,9 @@ coverAlt = "智悲佛网标志"
 
 ## 即时通讯
 
-你也可以通过以下方式给我们发消息。
-
-- **Telegram**　向 [@zhibeifw_com](https://t.me/zhibeifw_com) 发送私信。
-- **Signal**　搜索完整用户名 `zhibeifw.01`。
+1. 向 Telegram 用户 [@zhibeifw_com](https://t.me/zhibeifw_com) 发送私信。
+2. 加入 Telegram 群组 [https://t.me/zhibeifw_app](https://t.me/zhibeifw_app)。
+3. 订阅 Telegram 频道 [https://t.me/zhibeifw](https://t.me/zhibeifw)。
 
 ## 网站
 
@@ -25,7 +24,7 @@ coverAlt = "智悲佛网标志"
 
 ## 关注智悲佛网
 
-在 [X](https://x.com/zhibeifw) 或 [Facebook](https://facebook.com/zhibeifw) 上关注 **@zhibeifw**，也可以订阅 [Telegram 频道 @zhibeifw](https://t.me/zhibeifw)，了解智悲佛网的最新动态。
+在 [X](https://x.com/zhibeifw) 或 [Facebook](https://facebook.com/zhibeifw) 上关注 **@zhibeifw**，了解智悲佛网的最新动态。
 
 ## 开发与开源
 
