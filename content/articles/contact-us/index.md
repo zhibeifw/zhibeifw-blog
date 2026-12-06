@@ -14,9 +14,11 @@ coverAlt = "智悲佛网标志"
 
 ## 即时通讯
 
-1. 向 Telegram 用户 [@zhibeifw_com](https://t.me/zhibeifw_com) 发送私信。
-2. 加入 Telegram 群组 [https://t.me/zhibeifw_app](https://t.me/zhibeifw_app)。
-3. 订阅 Telegram 频道 [https://t.me/zhibeifw](https://t.me/zhibeifw)。
+向 Telegram 用户 [@zhibeifw_com](https://t.me/zhibeifw_com) 发送私信。
+
+加入 Telegram 群组 [https://t.me/zhibeifw_app](https://t.me/zhibeifw_app)。
+
+订阅 Telegram 频道 [https://t.me/zhibeifw](https://t.me/zhibeifw)。
 
 ## 网站
 
