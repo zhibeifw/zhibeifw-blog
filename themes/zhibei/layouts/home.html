@@ -21,8 +21,10 @@
   <section class="archive" aria-labelledby="zbfw-all">
     <h2 id="zbfw-all">更多信息</h2>
     <ul class="story-list">{{ range . }}{{ partial "story.html" . }}{{ end }}</ul>
-    <a class="text-link archive-more" href="{{ (site.GetPage "/articles").RelPermalink }}">查看全部文章 <span aria-hidden="true">→</span></a>
   </section>
+  {{ end }}
+  {{ with $articles }}
+    <a class="text-link archive-more" href="{{ (site.GetPage "/articles").RelPermalink }}">查看全部文章 <span aria-hidden="true">→</span></a>
   {{ end }}
 </main>
 {{ end }}
