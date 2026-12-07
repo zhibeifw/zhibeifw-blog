@@ -1,4 +1,4 @@
-<li data-category="{{ partial "category-key.html" .Params.category }}" data-date="{{ .Date.Format "2006-01-02" }}">
+<li data-category="{{ partial "category-key.html" . }}" data-date="{{ .Date.Format "2006-01-02" }}">
   <div class="story">
     <img class="story-cover" loading="lazy" alt="" src="{{ partial "cover-url.html" . }}">
     <span class="story-copy"><span class="kind">{{ .Params.category }}</span>

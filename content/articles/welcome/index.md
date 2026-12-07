@@ -1,7 +1,7 @@
 +++
 title = "智悲佛网博客上线了"
 date = "2026-12-04T16:00:00+08:00"
-category = "项目动态"
+category = "网站新闻"
 cover = "cover.webp"
 coverAlt = "Mac、iPad、iPhone 和 Apple Watch 上打开了同一门《大圆满前行讲解》"
 caption = "同一门《大圆满前行讲解》，在四种 Apple 设备上的样子。"

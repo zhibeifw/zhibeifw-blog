@@ -1,0 +1,10 @@
+- name: 网站新闻
+  key: news
+- name: 使用指南
+  key: guide
+- name: 版本更新
+  key: releases
+- name: 课程
+  key: courses
+- name: 活动
+  key: events

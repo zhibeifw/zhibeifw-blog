@@ -11,16 +11,19 @@ const previous = archive.querySelector("[data-prev]");
 const next = archive.querySelector("[data-next]");
 const query = new URLSearchParams(location.search);
 
-let topic = topics.find(button => button.dataset.choose === query.get("category")) || topics[0];
+const category = query.get("category");
+const previousKeys = new Map([["项目动态", "news"], ["update", "releases"], ["course", "courses"], ["event", "events"]]);
+const categoryKey = previousKeys.get(category) ?? category;
+let topic = topics.find(button => button.dataset.choose === categoryKey) || topics[0];
 let page = Number(query.get("page"));
 for (const [select, key] of [[year, "year"], [month, "month"]]) {
   select.value = query.get(key) || "";
 }
 
 function render() {
-  const matches = rows.filter(row =>
-    (topic.dataset.choose === "all" || row.dataset.category === topic.dataset.choose)
-    && (!year.value || row.dataset.date.startsWith(year.value))
+  const categoryRows = topic === topics[0] ? rows : rows.filter(row => row.dataset.category === topic.dataset.choose);
+  const matches = categoryRows.filter(row =>
+    (!year.value || row.dataset.date.startsWith(year.value))
     && (!month.value || row.dataset.date.slice(5, 7) === month.value));
   const pages = Math.ceil(matches.length / 6);
   page = Math.max(1, Math.min(pages, Number.isInteger(page) ? page : 1));
@@ -44,9 +47,14 @@ function render() {
   reset.disabled = topic === topics[0] && !year.value && !month.value;
   previous.disabled = page <= 1;
   next.disabled = page >= pages;
-  archive.querySelector(".archive-empty").hidden = matches.length > 0;
+  const empty = archive.querySelector(".archive-empty");
+  empty.hidden = matches.length > 0;
+  if (!matches.length) {
+    empty.querySelector("[role=status]").textContent = categoryRows.length ? "没有符合筛选条件的文章。"
+      : topic === topics[0] ? "暂无文章。" : "这个分类暂无文章。";
+  }
   archive.querySelector(".archive-pages").hidden = pages <= 1;
-  archive.querySelector(".page-count").textContent = "第 " + page + " / " + pages + " 页";
+  archive.querySelector(".page-count").textContent = pages ? "第 " + page + " / " + pages + " 页" : "";
   const url = new URL(location.href);
   for (const [key, value] of Object.entries({
     category: topic === topics[0] ? "" : topic.dataset.choose,

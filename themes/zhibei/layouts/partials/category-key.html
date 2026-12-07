@@ -1,2 +1,7 @@
-{{- $keys := dict "使用指南" "guide" "产品更新" "update" "政策说明" "policy" -}}
-{{- return (default . (index $keys .)) -}}
+{{- $key := "" -}}
+{{- with where site.Data.categories "name" "eq" .Params.category -}}
+  {{- $key = (index . 0).key -}}
+{{- else -}}
+  {{- errorf "文章 %s 的 category 必须是 data/categories.yaml 中的一个分类，当前值为 %v" .RelPermalink .Params.category -}}
+{{- end -}}
+{{- return $key -}}
